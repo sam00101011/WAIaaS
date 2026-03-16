@@ -1,0 +1,63 @@
+{
+  "name": "minhoyoo-iotrust/WAIaaS",
+  "description": "Wallet-as-a-Service for all AI agents in the world",
+  "accepts": [
+    {
+      "network": "eip155:8453",
+      "asset": "USDC",
+      "address": "YOUR_WALLET_ADDRESS"
+    }
+  ],
+  "resources": [
+    {
+      "path": "/api/balance",
+      "price": "0.01",
+      "description": "Pay-per-call access to /api/balance"
+    },
+    {
+      "path": "/api/send-token",
+      "price": "0.01",
+      "description": "Pay-per-call access to /api/send-token"
+    },
+    {
+      "path": "/api/transactions",
+      "price": "0.01",
+      "description": "Pay-per-call access to /api/transactions"
+    },
+    {
+      "path": "/api/policies",
+      "price": "0.01",
+      "description": "Pay-per-call access to /api/policies"
+    },
+    {
+      "path": "/api/wallets",
+      "price": "0.01",
+      "description": "Pay-per-call access to /api/wallets"
+    },
+    {
+      "path": "/api/sessions",
+      "price": "0.01",
+      "description": "Pay-per-call access to /api/sessions"
+    },
+    {
+      "path": "/api/admin",
+      "price": "0.01",
+      "description": "Pay-per-call access to /api/admin"
+    },
+    {
+      "path": "/mcp_setup",
+      "price": "0.01",
+      "description": "Pay-per-call access to mcp_setup"
+    },
+    {
+      "path": "/get_balance",
+      "price": "0.01",
+      "description": "Pay-per-call access to get_balance"
+    },
+    {
+      "path": "/send_token",
+      "price": "0.01",
+      "description": "Pay-per-call access to send_token"
+    }
+  ]
+}
